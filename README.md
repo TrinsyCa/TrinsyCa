@@ -1,7 +1,7 @@
 ![MasterHead](https://github.com/user-attachments/assets/2fbbc36f-2027-445b-9825-e2f3789249f1)
 
 <h1 align="center">👋 Hi, I'm Ömer İslamoğlu</h1>
-<h3 align="center">A Passionate Full Stack Developer at KLE Information Technologies</h3>
+<h3 align="center">A Passionate Full Stack Developer at Cool Travel Istanbul</h3>
 
 <h3 align="center">Connect with me</h3>
 
